@@ -1,0 +1,8 @@
+#+title: 2026-11-30
+
+* Artificial Intelligence
+- [[https://darioamodei.com/post/we-must-pace-the-frontier-part-2][Dario Amodei outlines legislation to pace frontier AI]] — Anthropic’s CEO proposes risk assessments, independent testing, embedded evaluators, limits on recursive self-improvement, and measures to pace frontier development.
+- [[https://mistral.ai/news/mistral-multimodal-embed/][Mistral releases an open 1.2B multimodal embedding model]] — Clipstral maps images, video, and multilingual text into one search-ready space, with weights and inference code available under Apache 2.0.
+- [[https://grok.com/news/cursor-is-now-grok-build][Cursor’s coding tools unite under the Grok Build brand]] — The rebranded desktop app and terminal companion add a faster agent workspace, shared team projects, and expanded multi-agent workflows.
+- [[https://openai.com/index/people-must-remain-in-control-of-the-future/][OpenAI calls for shared safeguards to keep people in control of superintelligence]] — Sam Altman and Greg Brockman propose evolving limits on superintelligence and safety requirements at capability thresholds, alongside common standards across AI developers.
+- [[https://cirg.org/statements/1/][Cryptography experts assess Anthropic’s findings on lattice cryptography]] — CIRG says the reported quantum attack does not threaten current NIST post-quantum standards in practice, recommends continuing their adoption, and urges diverse cryptographic designs and further research.
