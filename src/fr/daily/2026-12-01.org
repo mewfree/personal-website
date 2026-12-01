@@ -1,0 +1,4 @@
+#+title: 2026-12-01
+
+* Intelligence artificielle
+- [[https://openrouter.ai/amazon/ergo-1.0][Amazon dévoile Ergo, un modèle agentique à poids ouverts de 1 100 milliards de paramètres]] — Ce modèle à mélange d’experts vise les agents d’entreprise et le développement logiciel, avec un contexte d’un million de tokens.

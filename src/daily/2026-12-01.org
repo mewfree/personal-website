@@ -1,0 +1,4 @@
+#+title: 2026-12-01
+
+* Artificial Intelligence
+- [[https://openrouter.ai/amazon/ergo-1.0][Amazon releases open-weight Ergo, a 1.1T-parameter agentic model]] — The mixture-of-experts model targets enterprise agents and software development, with a 1M-token context window.
