@@ -1,0 +1,4 @@
+#+title: 2026-12-02
+
+* Artificial Intelligence
+- [[https://subq.ai/introducing-subq-savant][SubQ Savant brings 4M-token reasoning at smaller-model economics]] — The new model pairs a four-million-token context window with sparse attention designed to keep long-context inference efficient.

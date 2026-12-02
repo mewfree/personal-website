@@ -1,0 +1,4 @@
+#+title: 2026-12-02
+
+* Intelligence artificielle
+- [[https://subq.ai/introducing-subq-savant][SubQ Savant propose un raisonnement sur 4 millions de tokens à moindre coût]] — Ce nouveau modèle associe une fenêtre de contexte de quatre millions de tokens à une attention creuse conçue pour rendre l’inférence sur de longs contextes plus efficace.
