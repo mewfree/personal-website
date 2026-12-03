@@ -2,3 +2,7 @@
 
 * Intelligence artificielle
 - [[https://subq.ai/introducing-subq-savant][SubQ Savant propose un raisonnement sur 4 millions de tokens à moindre coût]] — Ce nouveau modèle associe une fenêtre de contexte de quatre millions de tokens à une attention creuse conçue pour rendre l’inférence sur de longs contextes plus efficace.
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/][Gemini 4 Live de Google accélère les échanges vocaux et la traduction en direct]] — Ces nouveaux modèles audio réduisent les délais de réponse et de traduction, avec une traduction en direct dans plus de 70 langues.
+
+* Cybersécurité
+- [[https://www.anthropic.com/news/joint-statement-post-quantum-cryptography][De grandes entreprises technologiques appellent à accélérer le passage à la cryptographie post-quantique]] — Huit entreprises soutiennent les recommandations américaines d’adopter les normes post-quantiques du NIST et de contribuer à sécuriser la transition d’Internet.
