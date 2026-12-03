@@ -1,0 +1,4 @@
+#+title: 2026-12-03
+
+* Intelligence artificielle
+- [[https://bfl.ai/blog/flux-3-1][FLUX 3.1 Image accélère la retouche précise jusqu’en 4K]] — Le nouveau modèle de Black Forest Labs génère des images en quelques secondes, gère plusieurs références cohérentes et permet des retouches ciblées sans modifier le reste de l’image.
