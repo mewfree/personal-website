@@ -1,0 +1,4 @@
+#+title: 2026-12-05
+
+* Cybersécurité
+- [[https://www.anthropic.com/news/joint-statement-cryptography][Anthropic et OpenAI accélèrent la transition post-quantique après avoir découvert des faiblesses cryptographiques]] — Les deux laboratoires indiquent que ces faiblesses ne menacent pas immédiatement le public et accélèrent la migration de leurs systèmes critiques vers la cryptographie post-quantique.

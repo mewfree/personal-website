@@ -1,0 +1,4 @@
+#+title: 2026-12-05
+
+* Cybersecurity
+- [[https://www.anthropic.com/news/joint-statement-cryptography][Anthropic and OpenAI urge faster post-quantum migration after finding cryptographic weaknesses]] — Both labs say the findings pose no immediate public threat and are accelerating migration of critical systems to post-quantum cryptography.
