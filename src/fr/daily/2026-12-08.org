@@ -1,0 +1,5 @@
+#+title: 2026-12-08
+
+* Intelligence artificielle
+- [[https://research.meta.ai/blog/muse-ember-1-1][Muse Ember 1.1 de Meta améliore les agents et le code tout en réduisant de moitié le coût par tâche]] — Le modèle progresse dans les domaines des agents, du code et du multimodal, avec des tarifs de jetons réduits et un traitement plus efficace des longs contextes.
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/][Nano Banana 3 de Google permet une retouche d’image précise et par calques, avec fonds transparents]] — Le modèle peut isoler des objets, modifier des calques et préserver la cohérence au fil des retouches, avec un déploiement dans les outils Google et les applications créatives.

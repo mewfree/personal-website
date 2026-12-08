@@ -1,0 +1,5 @@
+#+title: 2026-12-08
+
+* Artificial Intelligence
+- [[https://research.meta.ai/blog/muse-ember-1-1][Meta’s Muse Ember 1.1 boosts agent and coding performance while halving task costs]] — The upgraded model improves across agents, coding and multimodal work, with lower token prices and more efficient long-context processing.
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/][Google’s Nano Banana 3 adds precise, layered image editing and transparent backgrounds]] — The image model can isolate objects, edit layers and maintain consistency across iterative changes, with integrations rolling out across Google and creative tools.
