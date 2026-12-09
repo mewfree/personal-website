@@ -1,0 +1,4 @@
+#+title: 2026-12-09
+
+* Intelligence artificielle
+- [[https://exa.ai/blog/announcing-series-d][Exa lève 500 M$ pour bâtir un moteur d’information pour les agents IA]] — Valorisé à 7 milliards de dollars, le moteur de recherche veut étendre son index au-delà du Web, avec des données financières, aériennes et locales.

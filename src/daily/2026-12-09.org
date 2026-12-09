@@ -1,0 +1,4 @@
+#+title: 2026-12-09
+
+* Artificial Intelligence
+- [[https://exa.ai/blog/announcing-series-d][Exa raises $500M to build an information engine for AI agents]] — The $7B-valued search company plans to extend its index beyond the web with sources such as financial records, flight data and local information.
