@@ -1,0 +1,4 @@
+#+title: 2026-12-10
+
+* Intelligence artificielle
+- [[https://exa.ai/blog/exa-3-1][Exa 3.1 accélère la recherche et la rend plus efficace pour les agents IA]] — De nouveaux modèles d’embeddings améliorent la pertinence, la latence de recherche de Lite et Auto baisse jusqu’à 67 %, et les nouveaux extraits consomment 10 à 15 % moins de jetons.

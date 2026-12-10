@@ -1,0 +1,4 @@
+#+title: 2026-12-10
+
+* Artificial Intelligence
+- [[https://exa.ai/blog/exa-3-1][Exa 3.1 makes search faster and more efficient for AI agents]] — New embedding models improve retrieval, Lite and Auto search latency falls by up to 67%, and upgraded highlights use 10–15% fewer tokens.
