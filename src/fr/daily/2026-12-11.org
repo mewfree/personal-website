@@ -1,0 +1,4 @@
+#+title: 2026-12-11
+
+* Intelligence artificielle
+- [[https://openai.com/index/introducing-gpt-6-3-astra/][OpenAI présente GPT-6.3 Astra, un modèle multimodal pour l’ingénierie et le travail professionnel]] — Ce nouveau modèle phare combine de meilleures capacités de programmation et de création avec une compréhension directe de l’audio et de la vidéo, tout en élargissant l’accès dans ChatGPT et en accélérant les modes de l’API.

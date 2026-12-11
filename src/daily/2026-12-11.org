@@ -1,0 +1,4 @@
+#+title: 2026-12-11
+
+* Artificial Intelligence
+- [[https://openai.com/index/introducing-gpt-6-3-astra/][OpenAI introduces GPT-6.3 Astra for multimodal engineering and professional work]] — The new flagship model combines stronger coding and creative tools with direct audio and video understanding, while expanding access in ChatGPT and speeding up API modes.
