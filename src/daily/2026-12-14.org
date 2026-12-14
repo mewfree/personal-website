@@ -1,0 +1,4 @@
+#+title: 2026-12-14
+
+* Artificial Intelligence
+- [[https://openai.com/index/meet-skydive/][OpenAI introduces Skydive, a faster way to use your computer with ChatGPT]] — The macOS interface lets users direct desktop tasks by voice or text, with OpenAI reporting up to 26× faster responses than its existing computer-use feature.

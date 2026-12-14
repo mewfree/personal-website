@@ -1,0 +1,4 @@
+#+title: 2026-12-14
+
+* Intelligence artificielle
+- [[https://openai.com/index/meet-skydive/][OpenAI présente Skydive, une nouvelle façon d’utiliser son ordinateur avec ChatGPT]] — Cette interface macOS permet de piloter des tâches sur ordinateur par la voix ou le texte ; OpenAI annonce des réponses jusqu’à 26 fois plus rapides que celles de sa fonction actuelle de contrôle informatique.
