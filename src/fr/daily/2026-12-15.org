@@ -1,0 +1,5 @@
+#+title: 2026-12-15
+
+* Intelligence artificielle
+- [[https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/][Lyria 4 de Google transforme la génération musicale par IA en collaboration de studio modulable]] — Le modèle peut partir d’enregistrements et modifier des sections ou des instruments précis, pour une création musicale par IA plus itérative.
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/][Gemini Decision 2 accélère et améliore l’évaluation multimodale]] — Le modèle de décision de Google attribue des scores de probabilité à des textes, images, sons, vidéos et PDF, avec une prise en charge des longs contextes et des évaluations complexes.
