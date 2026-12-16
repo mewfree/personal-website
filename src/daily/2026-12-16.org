@@ -1,0 +1,5 @@
+#+title: 2026-12-16
+
+* Artificial Intelligence
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/][Gemini Live Duplex brings simultaneous seeing, listening and speaking to AI]] — Google’s new real-time model can follow visual context and join natural, overlapping conversation.
+- [[https://research.meta.ai/blog/muse-video2-and-image2][Meta’s Muse models turn prompts into short films, with tools for creative agents]] — Muse Video 2 generates clips up to 30 seconds, alongside the new Muse Image 2 model.
