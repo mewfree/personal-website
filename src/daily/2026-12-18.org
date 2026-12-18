@@ -1,0 +1,6 @@
+#+title: 2026-12-18
+
+* Artificial Intelligence
+- [[https://openai.com/index/introducing-gpt-live-1-2/][OpenAI brings full-duplex video to GPT-Live-1.2]] — The new voice model can listen, speak, and see simultaneously, bringing real-time visual guidance to ChatGPT and audio-visual agents to the API.
+- [[https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/][Google introduces faster, more efficient Gemini Helium]] — The new model targets high-volume workflows with lower latency and cost, stronger coding and multi-step task performance, and availability across Google’s AI products.
+- [[https://research.meta.ai/blog/muse-glimmer-1-5][Meta releases Muse Glimmer 1.5, a locally deployable agentic model]] — The 30-billion-parameter multimodal model targets coding and complex workflows, with quantized versions and open-source inference optimized for consumer hardware.
