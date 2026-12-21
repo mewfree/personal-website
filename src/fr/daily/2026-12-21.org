@@ -1,0 +1,4 @@
+#+title: 2026-12-21
+
+* Intelligence artificielle
+- [[https://subq.ai/subq-savant-1-5][SubQ Savant 1.5 allie de meilleures performances en programmation à une fenêtre de contexte de 4 M de tokens]] — Ce modèle mis à jour vise les tâches agentiques de longue durée tout en conservant ses tarifs bas, avec une remise de lancement de 50 % pendant sept jours.

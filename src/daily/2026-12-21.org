@@ -1,0 +1,4 @@
+#+title: 2026-12-21
+
+* Artificial Intelligence
+- [[https://subq.ai/subq-savant-1-5][SubQ Savant 1.5 pairs stronger coding with a 4M-token context window]] — The updated model targets long-horizon agentic work while keeping its low pricing, with a 50% launch discount for seven days.
