@@ -2,3 +2,9 @@
 
 * Artificial Intelligence
 - [[https://subq.ai/subq-savant-1-5][SubQ Savant 1.5 pairs stronger coding with a 4M-token context window]] — The updated model targets long-horizon agentic work while keeping its low pricing, with a 50% launch discount for seven days.
+- [[https://www.anthropic.com/news/updating-claudes-constitution][Anthropic revises Claude’s constitution for more autonomous AI collaboration]] — Version 2 clarifies Claude’s role, character and safety principles, adding guidance for long-running work with other AI agents.
+- [[https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6][Anthropic launches Opus 5.6 and Sonnet 5.6 with stronger coding and analysis]] — The new models improve agentic work, vision and reliability; Sonnet 5.6 becomes the default on Claude’s Free plan.
+- [[https://www.kimi.ai/blog/kimi-k3-2-flash][Kimi K3.2 Flash brings a million-token context window to everyday AI tasks]] — Moonshot AI’s faster, lower-cost model supports image and video input and targets coding, reasoning and agentic workflows.
+
+* Cybersecurity
+- [[https://openai.com/index/introducing-gpt-6-2-cyber/][OpenAI introduces GPT-6.2 Cyber for vulnerability research and patching]] — The specialized model can identify and fix flaws in software and binaries; OpenAI is initially offering it to selected defenders through Daybreak with additional safeguards.
