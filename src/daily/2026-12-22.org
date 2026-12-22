@@ -1,0 +1,6 @@
+#+title: 2026-12-22
+
+* Artificial Intelligence
+- [[https://openai.com/index/opening-an-openai-office-in-canada/][OpenAI opens a Toronto office to expand its Canadian presence]] — The new office will tap local AI talent and create more opportunities for Canadians to work on the company’s mission.
+- [[https://mistral.ai/news/mistral-discovery/][Mistral launches a research team to put frontier AI in scientists’ hands]] — Mistral Discovery will develop open AI models and computational tools for scientific research, in collaboration with research institutions and industry.
+- [[https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale][Figure’s 400-robot facility puts real-world learning on a loop]] — The Loop pools robots’ successes and failures every five minutes to train and redeploy improved policies, enabling controlled reinforcement-learning experiments at fleet scale.
